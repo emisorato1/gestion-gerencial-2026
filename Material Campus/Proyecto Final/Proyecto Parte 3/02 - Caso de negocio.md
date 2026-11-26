@@ -71,7 +71,7 @@ Sin registro de recortes por línea, suponemos que cada línea aporta un tercio 
 | Horas extras ligadas a completar pedidos, la mitad de 45 | $270.000 | Dinero: 22,5 horas extras pagadas |
 | Costo de no actuar | $1.570.000 | |
 
-Seguir como hoy equivale a unos $1,6 millones por mes, casi $19 millones por año. De eso, $270.000 por mes son dinero que se paga en horas extras; el resto, $1,3 millones, es tiempo de gente con sueldo que hoy se va en rearmar y avisar. La otra mitad de las horas extras responde a la falta de capacidad y no la contamos. Queda sin cuantificar el riesgo de que un distribuidor se canse de recibir pedidos incompletos. Cada mes de demora en decidir se pierde el neto mensual: entre {neto_mensual_conservador} y {neto_mensual_esperado}.
+Seguir como hoy equivale a unos $1,6 millones por mes, casi $19 millones por año: cada mes cuesta más del doble que todo el piloto. El 17 % es dinero que se paga en horas extras; el 83 % restante es tiempo de gente con sueldo que hoy se va en rearmar y avisar, unas 130 horas por mes, casi el 70 % del mes de una persona con 44 horas semanales (estimación). La otra mitad de las horas extras responde a la falta de capacidad y no la contamos. Queda sin cuantificar el riesgo de que un distribuidor se canse de recibir pedidos incompletos: a cada recortado le falta entre el 10 y el 30 % del pedido (dato aproximado), que viaja aparte y se cobra después. Cada mes de demora en decidir se pierde el neto mensual: entre {neto_mensual_conservador} y {neto_mensual_esperado}.
 
 ## Escenarios
 
