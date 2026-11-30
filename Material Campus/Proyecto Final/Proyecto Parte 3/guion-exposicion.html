@@ -6,6 +6,7 @@
 <!--
   Fuente del guion de la defensa de la Parte 3 (adaptado del de la Parte 2).
   Salida:  nice -n 10 "../Proyecto Parte 2/.venv/bin/weasyprint" guion-exposicion.html "Entrega/Guion de exposición Parte 3 - Dulxelitos.pdf"
+  En Windows, sin weasyprint: chrome --headless=new --no-pdf-header-footer --print-to-pdf="Entrega/Guion de exposición Parte 3 - Dulxelitos.pdf" guion-exposicion.html
   Usa guion-assets/miniaturas/lamina-NN.png (una imagen de cada lámina del pptx) y
   guion-assets/fuentes/ (Oswald y Public Sans). Si faltan las fuentes, cae en Arial Narrow y Arial.
   Las cifras son las del informe (Entrega/TP Final Parte 3 - Dulxelitos.md) y las de caso.json.
@@ -155,7 +156,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <div class="idea">
   <div class="rot">La idea central</div>
-  <p>Seguir igual cuesta unos <b>$1.570.000 por mes</b>. Poner el stock a la vista cuesta sobre todo tiempo del personal (de caja salen $446.400 en todo el proyecto) y se recupera en <b>13 meses</b> aun con la mitad de la mejora. Por eso la dirección no decide hoy un gasto grande: aprueba <b>un piloto de 2 semanas con un tope de $712.600</b>, y el resto del proyecto se libera solo si el piloto da Go.</p>
+  <p>Uno de cada cuatro pedidos sale incompleto o tarde, y seguir igual cuesta <b>más de $1,5 millones por mes</b>: más del doble que todo el piloto. Poner el stock a la vista cuesta sobre todo tiempo del personal (menos del 20 % sale de la caja) y se recupera en <b>13 meses</b> aun con la mitad de la mejora. Por eso la dirección no decide hoy un gasto grande: aprueba <b>un piloto de 2 semanas con un tope de $712.600</b>, y el resto del proyecto se libera solo si el piloto da Go.</p>
 </div>
 
 <div class="portada2">
@@ -187,13 +188,13 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 <div class="der">
 <div class="datos-t" style="margin-top:0">Tres cosas que no pueden faltar</div>
 <ol class="tres">
-  <li><div><b>La distinción entre tiempo y dinero.</b> De los $1.570.000 por mes, $270.000 son horas extras pagadas y $1.300.000 es tiempo de gente que cobra igual. Se mantiene en todo el caso.</div></li>
-  <li><div><b>El escenario conservador.</b> $342.722 por mes de neto, recupero en 13 meses, VAN a 3 años de $6,1 millones. Con la mitad de la mejora.</div></li>
-  <li><div><b>La decisión.</b> Tope de $712.600, techo de $2.457.883 que se libera solo con el Go, un hijo como responsable y la fecha límite del 15-1-2027.</div></li>
+  <li><div><b>La distinción entre tiempo y dinero.</b> Del costo de seguir igual, el 83 % es tiempo de gente que cobra igual y el 17 %, horas extras pagadas. Se mantiene en todo el caso.</div></li>
+  <li><div><b>El escenario conservador.</b> Recupera el 22 % de lo que hoy se pierde (unos $340.000 por mes), vuelve en 13 meses y deja $6,1 millones a 3 años. Con la mitad de la mejora.</div></li>
+  <li><div><b>La decisión.</b> Tope de $712.600 (solo el 8 % de caja), techo de unos $2,46 millones que se libera solo con el Go, un hijo como responsable y la fecha límite del 15-1-2027.</div></li>
 </ol>
 <p class="nota-turnos"><b>Cómo se cuenta el tiempo.</b> Los tiempos salen de contar las palabras de cada lámina a unas 140 por minuto, un ritmo de exposición, más pausado que una conversación porque hay que señalar la lámina. Las frases marcadas “si hay tiempo” no están en la cuenta y suman alrededor de un minuto. Hablando a 120 palabras por minuto, con las frases “si hay tiempo” incluidas, el texto dura casi 25 minutos: ese es el margen. <b>Puntos de control:</b> la lámina 4 tendría que terminar cerca del minuto 5, la 7 cerca del 9, la 10 cerca del 14 y la 13 cerca del 18. Si el reloj va atrasado, omitir las frases “si hay tiempo” y, en la lámina 6, saltear el detalle del tiempo interno nuevo.</p>
 <p class="nota-turnos"><b>Quién habla.</b> No está asignado: el grupo lo decide después. Conviene que cada integrante tenga un tramo seguido y que los cortes caigan entre los bloques del cuadro.</p>
-<p class="nota-turnos"><b>Las cifras.</b> Las láminas muestran los montos exactos ($342.722 por mes) y el informe los redondea a miles ($343.000). Son los mismos. Todo está en pesos constantes de noviembre de 2026.</p>
+<p class="nota-turnos"><b>Las cifras.</b> Las láminas muestran porcentajes y cifras redondeadas; los montos exactos están en el informe, para las preguntas. Solo el tope, $712.600, va exacto. Pesos constantes de noviembre de 2026. En las láminas, Juanjo figura como “Sistemas”.</p>
 </div>
 </div>
 
@@ -297,7 +298,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <h3 class="verde">Qué decir</h3>
   <p>El piloto es el experimento mínimo: <b>dos semanas</b>, un solo producto, <b>papas fritas</b>, en una planilla compartida y sin tocar Discovery. Va del <b>22 de febrero al 5 de marzo</b>.</p>
   <p>Mide cuatro cosas. Que la producción esté cargada en <b>8 de los 10 días hábiles</b>, cuando hoy lo está el 20 % de los días. Que los pedidos recortados o demorados queden en la <b>mitad o menos</b> de la base. Que la diferencia entre la planilla y lo contado sea de <b>hasta un 10 %</b>. Y que <b>4 de cada 5</b> avisos con fecha estimada se cumplan.</p>
-  <p>Lo que se pone en juego es acotado: un <b>tope de $712.600</b>, de los cuales solo <b>$57.600</b> salen de la caja. El resto es tiempo de gente que cobra su sueldo igual.</p>
+  <p>Lo que se pone en juego es acotado: un <b>tope de $712.600</b>, del que solo <b>el 8 %</b> sale de la caja. El resto es tiempo de gente que cobra su sueldo igual.</p>
   <p>La decisión es en la <b>semana 6</b> y la toma el dueño: Go, Ajustar o Pausar, con valores que se acuerdan antes de empezar.</p>
   <p class="sihay">Dos semanas con un solo producto dan una señal, no una demostración: no prueban el efecto en todo el catálogo ni la baja de las horas extras.</p>
   <p class="pase">Pase: “Ahora, cuánto cuesta no hacer nada.”</p>
@@ -312,7 +313,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
     <span class="chip"><b>½ o menos</b>de recortados<small>hipótesis</small></span>
     <span class="chip"><b>10 %</b>de diferencia en el conteo<small>hipótesis</small></span>
     <span class="chip"><b>4 de 5</b>fechas cumplidas<small>hipótesis</small></span>
-    <span class="chip"><b>$712.600</b>tope; $57.600 de caja<small>estimación</small></span>
+    <span class="chip"><b>$712.600</b>tope; 8 % de caja ($57.600)<small>estimación</small></span>
     <span class="chip"><b>22-2 al 5-3</b>piloto, semanas 4 y 5</span>
   </div></div>
   </div>
@@ -335,26 +336,26 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 05 ============ -->
 <section class="lamina" data-n="05">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 05</span><span class="raya"></span><span class="t">1 min 20</span></div><h2>Lo que cuesta seguir igual</h2><p class="enpantalla">En pantalla: $1.570.000 por mes en rojo; a la derecha dos barras (tiempo en naranja, dinero en oscuro) y abajo dos franjas.</p></div><img src="guion-assets/miniaturas/lamina-05.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 05</span><span class="raya"></span><span class="t">1 min 20</span></div><h2>Lo que cuesta seguir igual</h2><p class="enpantalla">En pantalla: $1.570.000 por mes en rojo; a la derecha dos barras, tiempo (83 %) en naranja y dinero (17 %) en oscuro, y abajo dos franjas: un mes de demora contra el piloto y lo que le falta a cada recortado.</p></div><img src="guion-assets/miniaturas/lamina-05.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
-  <p>Ahora lo nuevo. <mark>Seguir igual equivale a $1.570.000 por mes</mark>, unos $18.840.000 por año. Son dos cosas distintas y conviene no mezclarlas.</p>
-  <p>Lo naranja es <b>tiempo</b>: $1.300.000 por mes. Son unas 130 horas de Oficina y Depósito que se van en rearmar y avisar los 30 pedidos recortados por semana. La empresa las paga igual, porque son sueldos, así que no cambian lo que sale de la caja. Pero esa gente podría estar haciendo otra cosa.</p>
-  <p>Lo oscuro es <b>dinero</b>: $270.000 por mes de horas extras para completar pedidos. Es la mitad de las 45 horas, a $12.000 cada una, y es lo único que sale de la caja. La otra mitad responde a falta de capacidad y no la contamos.</p>
+  <p>Ahora lo nuevo. <mark>Seguir igual equivale a unos $1.570.000 por mes</mark>, casi $19 millones por año. Son dos cosas distintas y conviene no mezclarlas.</p>
+  <p>Lo naranja es <b>tiempo</b>: el <b>83 %</b>. Son unas 130 horas por mes de Oficina y Depósito que se van en rearmar y avisar los pedidos recortados, casi el 70 % del mes de una persona. La empresa las paga igual, porque son sueldos, así que no cambian lo que sale de la caja. Pero esa gente podría estar haciendo otra cosa.</p>
+  <p>Lo oscuro es <b>dinero</b>: el <b>17 %</b>, las horas extras para completar pedidos. Es la mitad de las 45 horas por mes, y es lo único que sale de la caja. La otra mitad responde a falta de capacidad y no la contamos.</p>
   <p>Esta diferencia entre tiempo y dinero la mantenemos en todo el caso de negocio, con los mismos colores.</p>
-  <p>Y dos cosas más. Cada mes que se demora la decisión se pierde el neto mensual del proyecto, entre <b>$342.722 y $800.639</b>. Y queda sin cuantificar el riesgo de que un distribuidor se canse de recibir pedidos incompletos.</p>
+  <p>Y dos cosas más. <mark>Cada mes que se demora la decisión se pierde más del doble de lo que cuesta todo el piloto.</mark> Y queda sin cuantificar el riesgo con los distribuidores: a cada recortado le falta entre el 10 y el 30 % del pedido, que viaja aparte y se cobra después.</p>
   <p class="pase">Pase: “Veamos cuánto cuesta cambiar y cuánto se gana.”</p>
   <div class="fila2">
   <div class="caja">
     <div class="rot">En qué fijarse</div>
-    <p>Decir “equivale a”, no “perdemos”. Los colores son los de todo el caso: naranja es tiempo del personal que cobra igual y oscuro es dinero de caja. Las 45 horas son el valor esperado del rango de 40 a 50, y que la mitad se ligue a pedidos faltantes es el supuesto 7 de la Parte 2.</p>
+    <p>Decir “equivale a”, no “perdemos”. Los colores son los de todo el caso: naranja es tiempo del personal que cobra igual y oscuro es dinero de caja. Las 45 horas son el valor esperado del rango de 40 a 50, y que la mitad se ligue a pedidos faltantes es el supuesto 7 de la Parte 2. El “70 % del mes de una persona” es una cuenta nuestra: 130 horas sobre un mes de 44 horas semanales.</p>
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
-    <span class="chip"><b>$1.570.000</b>por mes<small>estimación</small></span>
-    <span class="chip"><b>$18.840.000</b>por año</span>
-    <span class="chip"><b>$1.300.000</b>tiempo, unas 130 h<small>estimación</small></span>
-    <span class="chip"><b>$270.000</b>dinero, 22,5 h extras<small>estimación</small></span>
-    <span class="chip"><b>$12.000</b>la hora extra<small>dato aproximado</small></span>
+    <span class="chip"><b>$1.570.000</b>por mes; casi $19 M por año<small>estimación</small></span>
+    <span class="chip"><b>83 %</b>tiempo: $1.300.000, unas 130 h<small>estimación</small></span>
+    <span class="chip"><b>17 %</b>dinero: $270.000, 22,5 h extras<small>estimación</small></span>
+    <span class="chip"><b>× 2,2</b>un mes de seguir igual contra el piloto</span>
+    <span class="chip"><b>10 a 30 %</b>falta en cada recortado<small>dato aproximado</small></span>
   </div></div>
   </div>
   <h3 class="azul">Preguntas probables del comité</h3>
@@ -372,29 +373,29 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 06 ============ -->
 <section class="lamina" data-n="06">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 06</span><span class="raya"></span><span class="t">1 min 50</span></div><h2>Dos escenarios</h2><p class="enpantalla">En pantalla: dos tarjetas, conservador y esperado, cada una con dos entradas (recortados y horas extras), una barra de beneficio mensual en naranja y oscuro y el neto por mes en verde.</p></div><img src="guion-assets/miniaturas/lamina-06.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 06</span><span class="raya"></span><span class="t">1 min 50</span></div><h2>Dos escenarios</h2><p class="enpantalla">En pantalla: dos tarjetas, conservador y esperado, cada una con dos porcentajes grandes (baja de recortados y de horas extras), el beneficio por mes con su barra (83 % tiempo, 17 % dinero) y en verde qué parte de lo que hoy se pierde recupera.</p></div><img src="guion-assets/miniaturas/lamina-06.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>Cuantificamos <b>solo la alternativa elegida</b>: activar el módulo de stock de Discovery, con el piloto antes. No hay licencia ni equipos nuevos: el módulo ya está incluido, las PC ya existen y las horas de Juanjo son las de su servicio contratado. El costo es <b>tiempo del personal</b>.</p>
-  <p>Armamos dos escenarios, que cambian solo lo más incierto. El <b>conservador</b> supone la mitad de la mejora: los recortados bajan de 30 a unos 21 por semana, las horas extras bajan un 15 % y el efecto tarda 8 semanas más en llegar. El <b>esperado</b> llega a la meta: 90 % de pedidos completos, unos 12 o 13 recortados por semana y un 29 % menos de horas extras.</p>
-  <p>Miren la barra de cada tarjeta. Lo naranja es tiempo liberado: <b>$379.167</b> en el conservador y <b>$758.333</b> en el esperado. Lo oscuro es dinero que deja de salir: <b>$78.750</b> y <b>$157.500</b>.</p>
-  <p>A ese beneficio hay que restarle el <b>tiempo interno nuevo</b>, neto de lo que reemplaza: <b>$115.194 por mes</b>. La carga diaria reemplaza el control semanal, y cargar el pedido una vez reemplaza las copias.</p>
-  <p>El resultado es <mark>$342.722 por mes en el conservador y $800.639 en el esperado</mark>. Solo en caja, $78.750 y $157.500. Como referencia, alcanza con evitar unos 3 de los 30 recortados por semana para cubrir el tiempo interno nuevo, sin contar las horas extras.</p>
+  <p>Armamos dos escenarios, que cambian solo lo más incierto. El <b>conservador</b> supone la mitad de la mejora: los recortados bajan un <b>29 %</b>, las horas extras un <b>15 %</b>, y el efecto tarda 8 semanas más en llegar. El <b>esperado</b> llega a la meta del 90 % de pedidos completos: los recortados bajan un <b>58 %</b> y las horas extras un <b>29 %</b>.</p>
+  <p>El beneficio es de unos <b>$460.000 por mes</b> en el conservador y unos <b>$920.000</b> en el esperado. En los dos, el 83 % es tiempo liberado y el 17 %, dinero que deja de salir.</p>
+  <p>A ese beneficio hay que restarle el <b>tiempo de las tareas nuevas</b>, neto de lo que reemplazan: unos $115.000 por mes. La carga diaria reemplaza el control semanal, y cargar el pedido una vez reemplaza las copias.</p>
+  <p>El resultado: <mark>el conservador recupera el 22 % de lo que hoy se pierde y el esperado, el 51 %</mark>. Son unos $340.000 y $800.000 por mes. Como referencia, alcanza con evitar unos 3 de los 30 recortados por semana para cubrir el tiempo interno nuevo, sin contar las horas extras.</p>
   <p>No sumamos el margen de los recortados, porque la venta no se pierde, se manda después. El pedido de aprobación sale del escenario conservador.</p>
   <p class="sihay">Con las tres líneas en uso, las tareas nuevas suman unas 64 horas por mes y reemplazan unas 52: agregan unas 12 horas netas.</p>
   <p class="pase">Pase: “Veamos cuánto hay que poner y cuándo vuelve.”</p>
   <div class="fila2">
   <div class="caja">
     <div class="rot">En qué fijarse</div>
-    <p>Son dos vistas: la completa valora el tiempo al costo de la hora y la de caja cuenta solo horas extras. La baja de horas extras del caso (unas 7 y unas 13 por mes) es más prudente que la meta de la mitad, y es a propósito. El informe redondea a miles: $343.000 y $801.000 de neto, $458.000 y $916.000 de beneficio.</p>
+    <p>Son dos vistas: la completa valora el tiempo al costo de la hora y la de caja cuenta solo horas extras. La baja de horas extras del caso (unas 7 y unas 13 por mes) es más prudente que la meta de la mitad, y es a propósito. Los porcentajes de la caja verde se calculan sobre el costo de seguir igual: $342.722 y $800.639 sobre $1.570.000. Si preguntan por caja: $78.750 y $157.500 por mes.</p>
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
-    <span class="chip"><b>$342.722</b>neto por mes, conservador<small>estimación</small></span>
-    <span class="chip"><b>$800.639</b>neto por mes, esperado<small>estimación</small></span>
+    <span class="chip"><b>22 % / 51 %</b>de lo que hoy se pierde<small>estimación</small></span>
+    <span class="chip"><b>$342.722 / $800.639</b>neto por mes</span>
     <span class="chip"><b>$78.750 / $157.500</b>neto de caja</span>
-    <span class="chip"><b>$115.194</b>tiempo interno nuevo, neto</span>
-    <span class="chip"><b>30 → 21,25 / 12,5</b>recortados por semana<small>hipótesis</small></span>
-    <span class="chip"><b>45 → 38,44 / 31,87 h</b>extras por mes<small>estimación</small></span>
+    <span class="chip"><b>$115.194</b>tareas nuevas, neto</span>
+    <span class="chip"><b>−29 % / −58 %</b>recortados (30 → 21,25 / 12,5)<small>hipótesis</small></span>
+    <span class="chip"><b>−15 % / −29 %</b>horas extras (45 → 38,4 / 31,9)<small>estimación</small></span>
   </div></div>
   </div>
   <h3 class="azul">Preguntas probables del comité</h3>
@@ -412,26 +413,25 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 07 ============ -->
 <section class="lamina" data-n="07">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 07</span><span class="raya"></span><span class="t">1 min 30</span></div><h2>Cuánto se pone y cuándo vuelve</h2><p class="enpantalla">En pantalla: un gráfico de 18 meses con tres líneas (esperado, conservador y conservador solo caja) y a la derecha las cifras de cada escenario.</p></div><img src="guion-assets/miniaturas/lamina-07.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 07</span><span class="raya"></span><span class="t">1 min 30</span></div><h2>Cuánto se pone y cuándo vuelve</h2><p class="enpantalla">En pantalla: un gráfico de 18 meses con tres líneas (esperado, conservador y conservador solo caja) y a la derecha, por escenario, el máximo expuesto y los meses de recupero.</p></div><img src="guion-assets/miniaturas/lamina-07.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>El gráfico muestra el saldo acumulado mes a mes, en millones de pesos. Cuanto más abajo está la línea, más se puso. Cuando cruza el cero, <mark>se recuperó lo invertido</mark>.</p>
-  <p>El <b>esperado</b> toca fondo en mayo de 2027, con <b>$1,33 millones</b> puestos, y se recupera en el <b>mes 7</b>, agosto de 2027.</p>
-  <p>El <b>conservador</b>, que es el que importa para decidir, toca fondo en julio de 2027 con <b>$2,2 millones</b> puestos y se recupera en el <b>mes 13</b>, febrero de 2028. El primer año queda en unos $300.000 por debajo de cero y recién después empieza a dar ganancia.</p>
-  <p>La línea punteada es solo caja, las horas extras que salen o dejan de salir. Lo máximo expuesto es de <b>$436.304</b> y se recupera en el mes 12.</p>
+  <p>El <b>esperado</b> toca fondo en mayo de 2027, con <b>$1,3 millones</b> puestos, menos de un mes de seguir igual, y se recupera en el <b>mes 7</b>, agosto de 2027.</p>
+  <p>El <b>conservador</b>, que es el que importa para decidir, toca fondo en julio de 2027 con <b>$2,2 millones</b> puestos, un mes y medio de seguir igual, y se recupera en el <b>mes 13</b>, febrero de 2028. El primer año queda en unos $300.000 por debajo de cero y recién después empieza a dar ganancia.</p>
+  <p>¿En qué se va eso? En horas de la gente: capacitación y doble registro, un 28 %; la reunión semanal, un 26 %; los conteos iniciales de stock, un 24 %; y el piloto, la línea de base y la comunicación, un 22 %. La línea punteada es solo caja, las horas extras de los conteos: <mark>menos del 20 % del máximo expuesto</mark>, y se recupera en el mes 12.</p>
   <p>Con una tasa del 12 % real anual, el VAN a 3 años es de <b>$6,1 millones</b> en el conservador y de <b>$19,2 millones</b> en el esperado. Dicho simple: <mark>conviene, aunque en el conservador tarda un año en devolver lo invertido</mark>.</p>
   <p>Dos aclaraciones sobre estas cifras. El máximo expuesto incluye el tiempo del personal valorado al costo de la hora, y lo que sale de la caja es bastante menos. Y todo está en pesos constantes de noviembre de 2026.</p>
-  <p class="sihay">Los primeros meses concentran la preparación, el piloto, los conteos y el doble registro, y por eso la línea baja al principio.</p>
   <p class="pase">Pase: “Veamos qué pasa en el primer mes.”</p>
   <div class="fila2">
   <div class="caja">
     <div class="rot">En qué fijarse</div>
-    <p>El máximo expuesto es lo más que la empresa llega a poner antes de recuperar, con el tiempo del personal valorado; no es la inversión. Los $1,33 M de la lámina son $1,3 millones en el informe. El gráfico tiene 18 meses: los 12 primeros salen de la planilla y los 6 siguientes siguen con el neto mensual pleno. El 12 % es una decisión nuestra.</p>
+    <p>El máximo expuesto es lo más que la empresa llega a poner antes de recuperar, con el tiempo del personal valorado; no es la inversión. La lámina ya no muestra las fechas: julio de 2027 y febrero de 2028 en el conservador, mayo y agosto de 2027 en el esperado. El gráfico tiene 18 meses: los 12 primeros salen de la planilla y los 6 siguientes siguen con el neto mensual pleno. El 12 % es una decisión nuestra.</p>
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
-    <span class="chip"><b>$2,2 M · mes 13</b>conservador: máximo expuesto y recupero</span>
-    <span class="chip"><b>$1,33 M · mes 7</b>esperado: máximo expuesto y recupero</span>
-    <span class="chip"><b>$436.304 · mes 12</b>conservador, solo caja</span>
+    <span class="chip"><b>$2,2 M · 13 meses</b>conservador: máximo expuesto y recupero</span>
+    <span class="chip"><b>$1,3 M · 7 meses</b>esperado: máximo expuesto y recupero</span>
+    <span class="chip"><b>$436.304 · mes 12</b>conservador, solo caja (menos del 20 %)</span>
     <span class="chip"><b>$6,1 M / $19,2 M</b>VAN a 3 años<small>estimación</small></span>
     <span class="chip"><b>−$295.877</b>primer año, conservador</span>
     <span class="chip"><b>12 %</b>tasa real anual</span>
@@ -440,8 +440,8 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <h3 class="azul">Preguntas probables del comité</h3>
   <div class="qs">
   <div class="q">
-    <h4>¿Cuánto es lo máximo que puede perder la empresa?</h4>
-    <p>Antes de recuperar, el máximo expuesto del conservador es de $2,2 millones, de los cuales $436.304 son dinero de caja; casi todo es tiempo de su gente. Solo en caja también cierra: VAN de $1,5 millones y recupero en el mes 12. Y como se aprueba por tramos, lo que se compromete primero es el tope del piloto, $712.600.</p>
+    <h4>¿En qué se van los $2,2 millones? ¿Es lo máximo que puede perder la empresa?</h4>
+    <p>Casi todo son horas de su gente: capacitación y doble registro, reunión semanal, conteos iniciales y piloto ($1,83 millones con contingencia), más el tiempo de las tareas nuevas antes de que llegue el beneficio. De caja son $436.304, las horas extras de los conteos. Solo en caja también cierra: VAN de $1,5 millones y recupero en el mes 12. Y como se aprueba por tramos, lo que se compromete primero es el tope del piloto, $712.600.</p>
   </div>
   <div class="q">
     <h4>¿Y si el efecto tarda más o rinde menos?</h4>
@@ -452,7 +452,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 08 ============ -->
 <section class="lamina" data-n="08">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 08</span><span class="raya"></span><span class="t">1 min 25</span></div><h2>Los primeros 30 días</h2><p class="enpantalla">En pantalla: cuatro tarjetas, una por semana, con sus tareas y su responsable; la cuarta, oscura, es el comienzo del piloto. Abajo, una franja verde.</p></div><img src="guion-assets/miniaturas/lamina-08.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 08</span><span class="raya"></span><span class="t">1 min 25</span></div><h2>Los primeros 30 días</h2><p class="enpantalla">En pantalla: cuatro tarjetas, una por semana, con sus tareas y su responsable (las tareas técnicas figuran como “Sistemas”); la cuarta, oscura, es el comienzo del piloto.</p></div><img src="guion-assets/miniaturas/lamina-08.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>El plan lo lleva adelante la propia empresa. Veamos el primer mes, semana a semana. Si la dirección decide <b>antes del 15 de enero</b>, la semana 1 comienza el <b>lunes 1 de febrero de 2027</b>.</p>
   <p>En la <b>semana 1</b>, el dueño designa por escrito al responsable y a los suplentes, fija los umbrales y el tope, y Oficina vuelve a medir la línea de base: cada pedido con su faltante.</p>
@@ -480,7 +480,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <div class="qs">
   <div class="q">
     <h4>¿Y si la decisión se demora?</h4>
-    <p>El calendario se corre, y cada mes de demora se pierde el neto mensual del proyecto, entre $342.722 y $800.639.</p>
+    <p>El calendario se corre, y cada mes de demora se pierde el neto mensual del proyecto, entre unos $340.000 y $800.000: del 22 al 51 % de lo que hoy cuesta seguir igual.</p>
   </div>
   <div class="q">
     <h4>¿Cuánto tiempo le lleva esto al hijo responsable?</h4>
@@ -495,7 +495,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 09 ============ -->
 <section class="lamina" data-n="09">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 09</span><span class="raya"></span><span class="t">1 min 30</span></div><h2>Quién decide y cuándo</h2><p class="enpantalla">En pantalla: una línea de tiempo con cinco puntos (semanas 6, 12, 17, 22 y 26), las tres salidas (Go, Ajustar, Pausar) y una franja con los roles.</p></div><img src="guion-assets/miniaturas/lamina-09.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 09</span><span class="raya"></span><span class="t">1 min 30</span></div><h2>Quién decide y cuándo</h2><p class="enpantalla">En pantalla: una línea de tiempo con cinco puntos (semanas 6, 12, 17, 22 y 26), las tres salidas (Go, Ajustar, Pausar) y una franja con los roles; el líder técnico figura como “Sistemas”.</p></div><img src="guion-assets/miniaturas/lamina-09.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>Hay <b>cinco puntos de decisión</b> en 6 meses. En cada uno decide el dueño, con valores que se acuerdan <mark>antes de ver los resultados</mark>.</p>
   <p>El primero, el jueves <b>11 de marzo</b>, es el grande: termina el piloto y se decide activar la primera línea, Salados, repetir o parar. Con el Go se libera el techo del proyecto. Después hay uno al cerrar cada línea, en las semanas 12, 17 y 22, y uno de cierre a los 6 meses.</p>
@@ -536,7 +536,7 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 10 ============ -->
 <section class="lamina" data-n="10">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 10</span><span class="raya"></span><span class="t">1 min 35</span></div><h2>Qué puede salir mal</h2><p class="enpantalla">En pantalla: cuatro riesgos (datos, Juanjo, continuidad, caja), cada uno con su probabilidad e impacto, y a la derecha el plan B en cuatro pasos.</p></div><img src="guion-assets/miniaturas/lamina-10.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 10</span><span class="raya"></span><span class="t">1 min 35</span></div><h2>Qué puede salir mal</h2><p class="enpantalla">En pantalla: cuatro riesgos (datos, sistemas, continuidad, caja), cada uno con su probabilidad e impacto, y a la derecha el plan B en cuatro pasos.</p></div><img src="guion-assets/miniaturas/lamina-10.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>Los riesgos que importan son los de <b>ejecución</b>, porque los supuestos de la Parte 2 ya se prueban en el piloto. Los ordenamos por urgencia. La probabilidad y el impacto son una lectura nuestra, que se revisa en cada punto de decisión.</p>
   <p>El primero son los <b>datos</b>: que el disponible no coincida con lo que hay. Se controla con un conteo inicial por línea, con el visto bueno de Depósito, y manda lo contado.</p>
@@ -548,12 +548,12 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <div class="fila2">
   <div class="caja">
     <div class="rot">En qué fijarse</div>
-    <p>Decir “Juanjo” sin rodeos: integra el grupo, pero sus tareas son las de su servicio contratado con la empresa, que sigue después de este trabajo. La lámina muestra 4 de los 6 riesgos del informe; la franja de abajo nombra los otros. La probabilidad y el impacto son hipótesis nuestras.</p>
+    <p>Decir “Juanjo” sin rodeos (en la lámina figura como “Sistemas”): integra el grupo, pero sus tareas son las de su servicio contratado con la empresa, que sigue después de este trabajo. La lámina muestra 4 de los 6 riesgos del informe; los otros dos van en la frase “si hay tiempo”. La probabilidad y el impacto son hipótesis nuestras.</p>
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
     <span class="chip"><b>Datos</b>prob. alta, impacto alto</span>
-    <span class="chip"><b>Juanjo y continuidad</b>prob. media, impacto alto</span>
+    <span class="chip"><b>Sistemas y continuidad</b>prob. media, impacto alto</span>
     <span class="chip"><b>Caja</b>prob. media, impacto medio</span>
     <span class="chip"><b>20 %</b>contingencia del conservador</span>
     <span class="chip"><b>5 días hábiles</b>de plan B para decidir reanudar o pausar</span>
@@ -619,10 +619,10 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
 
 <!-- ============ LÁMINA 12 ============ -->
 <section class="lamina" data-n="12">
-  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 12</span><span class="raya"></span><span class="t">1 min 30</span></div><h2>Impactos responsables</h2><p class="enpantalla">En pantalla: seis tarjetas, la primera destacada (horas extras: de −7 a −13 h por mes) y las otras cinco: cambio de tareas, habilidad digital, papel, privacidad y equipos.</p></div><img src="guion-assets/miniaturas/lamina-12.png" alt=""></div>
+  <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 12</span><span class="raya"></span><span class="t">1 min 30</span></div><h2>Impactos responsables</h2><p class="enpantalla">En pantalla: seis tarjetas, la primera destacada (horas extras: de −15 a −29 %) y las otras cinco: cambio de tareas, habilidad digital, papel, privacidad y equipos.</p></div><img src="guion-assets/miniaturas/lamina-12.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>Seis impactos. Empezamos por el más sensible: las <b>horas extras</b>, que para los operarios son ingreso.</p>
-  <p>Esperamos que bajen <b>unas 7 horas por mes</b> en el conservador y <b>unas 13</b> en el esperado. Para cuidarlo, se les avisa antes del piloto cuánto se espera que bajen, baja por línea y no de golpe, y solo bajan las que se hacían por pedidos faltantes: las demás rotan entre quienes las hacen hoy. Los conteos de fin de semana, que se pagan como horas extras, se les ofrecen primero.</p>
+  <p>Esperamos que bajen entre un <b>15 %</b> en el conservador y un <b>29 %</b> en el esperado: unas 7 a 13 horas por mes. Para cuidarlo, se les avisa antes del piloto cuánto se espera que bajen, baja por línea y no de golpe, y solo bajan las que se hacían por pedidos faltantes: las demás rotan entre quienes las hacen hoy. Los conteos de fin de semana, que se pagan como horas extras, se les ofrecen primero.</p>
   <p>Segundo, el <b>cambio de tareas</b>: cada tarea nueva reemplaza otra. El caso <mark>no supone ninguna baja de personal</mark>, y proponemos que el dueño lo diga al presentar el proyecto.</p>
   <p>Después vienen la habilidad digital desigual, el papel, la privacidad de los 57 distribuidores y los equipos, que no se compran: se usan las PC que ya están.</p>
   <p>Dos cosas quedan sin compensar y las decimos. La baja de horas extras en sí, que es el resultado buscado. Y la energía de las PC, que es un consumo marginal. Si la dirección quiere reconocer ese ingreso de otra forma, es una decisión suya y el caso no la incluye.</p>
@@ -630,11 +630,11 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <div class="fila2">
   <div class="caja">
     <div class="rot">En qué fijarse</div>
-    <p>Conviven dos números de horas extras. La meta del proyecto es la mitad, de 40 a 50 por mes a 20 o 25. La estimación del caso es más prudente: una baja de unas 7 a unas 13 horas. Decirlo con claridad para que no parezca una contradicción. La lámina muestra la estimación.</p>
+    <p>Conviven dos números de horas extras. La meta del proyecto es la mitad, de 40 a 50 por mes a 20 o 25. La estimación del caso es más prudente: una baja del 15 al 29 %, unas 7 a 13 horas. Decirlo con claridad para que no parezca una contradicción. La lámina muestra la estimación.</p>
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
-    <span class="chip"><b>−7 a −13 h</b>extras por mes<small>estimación</small></span>
+    <span class="chip"><b>−15 a −29 %</b>horas extras, unas 7 a 13 h por mes<small>estimación</small></span>
     <span class="chip"><b>40 a 50 → 20 a 25</b>meta de horas extras<small>hipótesis</small></span>
     <span class="chip"><b>57</b>distribuidores</span>
     <span class="chip"><b>$0</b>en equipos nuevos</span>
@@ -663,11 +663,11 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 13</span><span class="raya"></span><span class="t">1 min 25</span></div><h2>Lo que puede preguntar la dirección</h2><p class="enpantalla">En pantalla: seis objeciones entre comillas, cada una con una respuesta corta.</p></div><img src="guion-assets/miniaturas/lamina-13.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>Estas son las frases que se escuchan en la empresa. <mark>Todas parten de algo cierto</mark>, y cada respuesta empieza por reconocerlo.</p>
-  <p><b>“Siempre anduvo así.”</b> Es cierto, y anduvo mientras el volumen se podía seguir de memoria. Hoy 30 de unos 125 pedidos salen recortados o demorados, y seguir igual equivale a $1.570.000 por mes, de los cuales $270.000 son dinero.</p>
+  <p><b>“Siempre anduvo así.”</b> Es cierto, y anduvo mientras el volumen se podía seguir de memoria. Pero hoy <b>1 de cada 4 pedidos</b> sale incompleto o tarde, y seguir igual equivale a más de $1,5 millones por mes.</p>
   <p><b>“La gente no va a cargar.”</b> Tiene razón en que una planta sin margen no suma tareas sola. Por eso la carga reemplaza el control semanal, va dentro del turno, tiene suplente y es condición para el Go: 8 de 10 días, o no se sigue.</p>
-  <p><b>“No sabemos si lo que se gasta se recupera.”</b> En el conservador, $342.722 de neto por mes, recupero en 13 meses y VAN a 3 años de $6,1 millones. Por eso el pedido es acotado.</p>
+  <p><b>“No sabemos si lo que se gasta se recupera.”</b> Aun en el peor escenario vuelve en <b>13 meses</b> y deja $6,1 millones a 3 años. Por eso el pedido es acotado.</p>
   <p><b>“Lo manejamos a simple vista.”</b> Funciona para quien conoce la planta, y ese conocimiento no se descarta. Pero el stock no se registra y el faltante aparece recién al armar el pedido. Si a simple vista alcanzaba, el piloto lo va a mostrar: 2 semanas, un solo producto.</p>
-  <p class="sihay">“Con la planta al límite, un cambio puede trabar todo”: el peor caso es chico, 2 semanas, y se corta cuando se quiera. “Si registramos el stock, pierdo el criterio”: sigue decidiendo quien conoce la planta, ahora con los pedidos a la vista.</p>
+  <p class="sihay">“Con la planta al límite, un cambio puede trabar todo”: el peor caso es chico, 2 semanas, se corta cuando se quiera y cuesta menos de medio mes de seguir igual. “Si registramos el stock, pierdo el criterio”: sigue decidiendo quien conoce la planta, ahora con los pedidos a la vista.</p>
   <p class="pase">Pase: “Resumimos lo que le pedimos a la dirección.”</p>
   <div class="fila2">
   <div class="caja">
@@ -676,7 +676,8 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
-    <span class="chip"><b>$1.570.000</b>por mes; $270.000 en dinero</span>
+    <span class="chip"><b>1 de cada 4</b>pedidos incompletos o tarde</span>
+    <span class="chip"><b>+$1,5 M</b>por mes, seguir igual</span>
     <span class="chip"><b>8 de 10</b>días con carga, condición del Go</span>
     <span class="chip"><b>$712.600</b>tope del piloto</span>
     <span class="chip"><b>13 meses</b>recupero, conservador</span>
@@ -701,11 +702,11 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   <div class="cab"><div class="izq"><div class="linea"><span class="num">Lámina 14</span><span class="raya"></span><span class="t">1 min 25</span></div><h2>Lo que le pedimos a la dirección</h2><p class="enpantalla">En pantalla, sobre fondo oscuro: cuatro compromisos (tope, techo, responsable, fecha) y una franja verde con el escenario conservador.</p></div><img src="guion-assets/miniaturas/lamina-14.png" alt=""></div>
   <h3 class="verde">Qué decir</h3>
   <p>Lo que le pedimos a la dirección es acotado: <mark>aprobar el piloto de 2 semanas con papas fritas</mark>, con cuatro compromisos.</p>
-  <p>Primero, el <b>tope</b>: $712.600 para el piloto, las semanas 1 a 6. De eso, $57.600 salen de la caja. Si el piloto no da, se vuelve atrás sin haber tocado Discovery.</p>
-  <p>Segundo, el <b>techo</b>: $2.457.883 para el proyecto completo, las semanas 1 a 26, sin restar beneficios. De eso, $446.400 son caja. <b>Se libera solo con el Go</b> de la semana 6.</p>
+  <p>Primero, el <b>tope</b>: $712.600 para el piloto, las semanas 1 a 6. Solo el <b>8 %</b> sale de la caja. Si el piloto no da, se vuelve atrás sin haber tocado Discovery.</p>
+  <p>Segundo, el <b>techo</b>: unos <b>$2,46 millones</b> para el proyecto completo, las semanas 1 a 26, sin restar beneficios. Menos del 20 % es caja. <b>Se libera solo con el Go</b> de la semana 6.</p>
   <p>Tercero, el <b>responsable</b>: que la dirección designe a uno de los hijos como responsable único, con Juanjo como líder técnico y un suplente interno.</p>
   <p>Cuarto, la <b>fecha</b>: la decisión, antes del 15 de enero de 2027, para comenzar el lunes 1 de febrero. El piloto es del 22 de febrero al 5 de marzo, y el Go, Ajustar o Pausar, el jueves 11 de marzo.</p>
-  <p>Aun en el escenario conservador, el proyecto deja <b>$342.722 por mes</b>, se recupera en <b>13 meses</b> y el VAN a 3 años es de <b>$6,1 millones</b>. Y se puede cortar en cualquier momento: <mark>pausar no necesita permiso, avanzar sí</mark>.</p>
+  <p>Aun en el escenario conservador, el proyecto <b>recupera más de 1 de cada 5 pesos</b> que hoy se pierden, vuelve en <b>13 meses</b> y deja <b>$6,1 millones</b> a 3 años. Y se puede cortar en cualquier momento: <mark>pausar no necesita permiso, avanzar sí</mark>.</p>
   <p class="pausa">Pausa de un segundo antes de la última frase. Después, una sola línea de cierre y pasar a las preguntas.</p>
   <p>Eso es lo que necesitamos que decidan. Quedamos a disposición para las preguntas. Gracias.</p>
   <div class="fila2">
@@ -715,17 +716,17 @@ p.sihay::before { content: "si hay tiempo · "; font-family: "Oswald", "Arial Na
   </div>
   <div class="c2"><div class="datos-t">Las cifras de esta lámina</div>
   <div class="chips">
-    <span class="chip"><b>$712.600</b>tope; $57.600 de caja</span>
-    <span class="chip"><b>$2.457.883</b>techo; $446.400 de caja</span>
+    <span class="chip"><b>$712.600</b>tope; 8 % de caja ($57.600)</span>
+    <span class="chip"><b>$2,46 M</b>techo ($2.457.883); $446.400 de caja</span>
     <span class="chip"><b>15-1-2027</b>fecha límite</span>
     <span class="chip"><b>11-3</b>Go, Ajustar o Pausar</span>
-    <span class="chip"><b>$342.722 · 13 meses · $6,1 M</b>conservador</span>
+    <span class="chip"><b>22 % · 13 meses · $6,1 M</b>conservador</span>
   </div></div>
   </div>
   <h3 class="azul">Preguntas probables del comité</h3>
   <div class="qs">
   <div class="q">
-    <h4>¿Por qué el techo es de $2.457.883 si la puesta en marcha es de $1.828.000?</h4>
+    <h4>¿Por qué el techo es de $2,46 millones si la puesta en marcha es de $1,83 millones?</h4>
     <p>Porque el techo es la puesta en marcha completa con 20 % de contingencia, $1,83 millones, más $630.000 del tiempo interno recurrente de las semanas 4 a 26, a medida que cada línea queda en uso. No resta beneficios.</p>
   </div>
   <div class="q">
