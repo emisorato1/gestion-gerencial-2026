@@ -1,4 +1,6 @@
 // Presentacion de la defensa final (Parte 3) de Dulxelitos: 14 laminas, ~20 minutos.
+// OJO: la presentación oficial se retocó a mano después de generarla (commit cb78da1 y
+// correcciones de las láminas 10 y 13). Volver a correr este script pisa esos cambios.
 // Mismo estilo que las Partes 1 y 2 (../Proyecto Parte 2/armar-presentacion.js): paleta,
 // tipografias y helpers. Ningun monto esta escrito a mano: todo sale de caso.json (la
 // planilla es la unica fuente), incluidas las fechas, que se calculan desde la semana 1.
